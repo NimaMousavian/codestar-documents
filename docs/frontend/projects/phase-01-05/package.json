@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "build:ts": "tsc",
+    "build:css": "sass styles.scss styles.css --no-source-map",
+    "build": "npm run build:ts && npm run build:css",
+    "watch:ts": "tsc --watch",
+    "watch:css": "sass --watch styles.scss:styles.css --no-source-map",
+    "dev": "npm run watch:ts & npm run watch:css"
+  },
+  "devDependencies": {
+    "typescript": "^5.x",
+    "sass": "^1.x"
+  }
+}
