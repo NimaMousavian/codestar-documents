@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# TypeScript build output
+dist/
+build/
+out/
+*.js
+*.js.map
+*.d.ts
+*.tsbuildinfo
+
+# Exception: if you really need to keep a specific compiled file, use !
+# !path/to/specific-file.js
+
+# Sass / CSS
+*.css
+*.css.map
+.sass-cache/
+.sass-cache/**
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
