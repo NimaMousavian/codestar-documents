@@ -7,7 +7,7 @@ import { BookService } from './services/book';
 import { DialogBookForm } from './dialog-book-form/dialog-book-form';
 
 @Component({
-  imports: [RouterOutlet, Navbar, BookList],
+  imports: [RouterOutlet, Navbar],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
