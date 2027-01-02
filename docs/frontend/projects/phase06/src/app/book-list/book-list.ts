@@ -1,6 +1,5 @@
 import { Component, inject } from '@angular/core';
 import { BookService } from '../services/book';
-import { MatButton } from '@angular/material/button';
 import { BookCard } from '../book-card/book-card';
 import { Book } from '../../models/book.model';
 import { MatDialog } from '@angular/material/dialog';
@@ -31,7 +30,7 @@ export class BookList {
   }
 
   onEditBook(book: Book) {
-    this.openDialog( book);
+    this.openDialog(book);
   }
 
   openAddBook() {

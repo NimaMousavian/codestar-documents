@@ -15,7 +15,6 @@ import { Book } from '../../models/book.model';
 import { MatSelectModule } from '@angular/material/select';
 import { GENRES } from '../models/genres';
 
-
 @Component({
   imports: [
     ReactiveFormsModule,

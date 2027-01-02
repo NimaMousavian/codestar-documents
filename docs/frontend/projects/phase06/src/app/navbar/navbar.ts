@@ -1,7 +1,6 @@
 import { Component, input, output } from '@angular/core';
-import {  MatButtonModule } from '@angular/material/button';
-import {MatCardModule } from '@angular/material/card';
-import { BookService } from '../services/book';
+import { MatButtonModule } from '@angular/material/button';
+import { MatCardModule } from '@angular/material/card';
 
 @Component({
   imports: [MatButtonModule, MatCardModule],
@@ -17,5 +16,3 @@ export class Navbar {
     this.addBook.emit();
   }
 }
-
-

@@ -19,16 +19,16 @@ export class BookDetails implements OnInit {
   missingId = false;
 
   ngOnInit() {
-    this.route.paramMap.subscribe(params => {
+    this.route.paramMap.subscribe((params) => {
       const id = params.get('id');
 
-      if(!id) {
+      if (!id) {
         this.missingId = true;
         this.book = undefined;
         return;
       }
       this.missingId = false;
       this.book = this.bookService.getBookById(id);
-    })
+    });
   }
 }

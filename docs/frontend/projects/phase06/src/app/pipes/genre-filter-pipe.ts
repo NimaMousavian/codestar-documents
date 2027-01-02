@@ -6,7 +6,7 @@ import { GENRES } from '../models/genres';
   name: 'genreFilter',
 })
 export class GenreFilterPipe implements PipeTransform {
-  transform(books:Book[]|null, genre:string): Book[] {
+  transform(books: Book[] | null, genre: string): Book[] {
     if (!books) {
       return [];
     }
@@ -19,7 +19,6 @@ export class GenreFilterPipe implements PipeTransform {
       return [];
     }
 
-
-    return books.filter((book:Book) => book.genre === genre);
+    return books.filter((book: Book) => book.genre === genre);
   }
 }

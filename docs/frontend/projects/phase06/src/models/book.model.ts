@@ -2,6 +2,6 @@ export interface Book {
   id: string;
   title: string;
   author: string;
-  publicationDate:string;
+  publicationDate: string;
   genre: string;
 }
