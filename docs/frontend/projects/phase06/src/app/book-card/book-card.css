@@ -3,6 +3,9 @@
   border-radius: 18px;
   border: solid 1px hsl(204, 100%, 60%);
 }
+.book-card:hover {
+  background-color: hsl(204, 100%, 92%);
+}
 
 .book-card:hover {
   transform: translateY(-4px);

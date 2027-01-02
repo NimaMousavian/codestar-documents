@@ -2,9 +2,8 @@
 
 <main>
   <app-navbar [heading]="title()" (addBook)="onAddBook()"></app-navbar>
-  <app-book-list></app-book-list>
+  <router-outlet />
 </main>
 
 
 
-<router-outlet />

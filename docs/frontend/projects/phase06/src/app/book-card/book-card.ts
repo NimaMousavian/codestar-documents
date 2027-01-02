@@ -5,10 +5,11 @@ import { MatIconModule } from '@angular/material/icon';
 import { Book } from '../../models/book.model';
 import { DatePipe } from '@angular/common';
 import { MatTooltip } from '@angular/material/tooltip';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-book-card',
-  imports: [MatCardModule, MatButtonModule, MatIconModule, DatePipe,MatTooltip],
+  imports: [MatCardModule, MatButtonModule, MatIconModule, DatePipe,MatTooltip,RouterLink],
   templateUrl: './book-card.html',
   styleUrl: './book-card.css',
 })

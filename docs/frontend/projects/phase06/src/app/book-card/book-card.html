@@ -3,7 +3,7 @@
   <mat-card-header>
     <mat-card-title class="text-lg font-bold line-clamp-2">
       عنوان کتاب:
-      {{ book().title }}
+      <a [routerLink]="['/books', book().id]">{{ book().title }}</a>
     </mat-card-title>
     <mat-card-subtitle class="mt-1">
       نویسنده:
@@ -21,7 +21,7 @@
 
       <div class="flex items-center gap-2">
         <mat-icon class="text-base">calendar_today</mat-icon>
-        <span>{{ (book().publicationDate | date: 'mediumDate')  || 'نامشخص' }}</span>
+        <span>{{ (book().publicationDate | date: 'mediumDate') || 'نامشخص' }}</span>
       </div>
     </div>
   </mat-card-content>
