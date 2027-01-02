@@ -1,4 +1,9 @@
-<mat-card class="book-card h-full flex flex-col border border-blue-400 shadow-blue-400 shadow-2xl">
+<mat-card
+  class="book-card h-full flex flex-col border border-blue-400 shadow-blue-400 shadow-2xl"
+  appDeleteKey
+  (deleteKey)="delete.emit(book().id)"
+  )
+>
   <!-- هدر کارت -->
   <mat-card-header>
     <mat-card-title class="text-lg font-bold line-clamp-2">
