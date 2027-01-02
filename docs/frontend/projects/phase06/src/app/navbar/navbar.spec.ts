@@ -12,6 +12,7 @@ describe('Navbar', () => {
 
     fixture = TestBed.createComponent(Navbar);
     component = fixture.componentInstance;
+    fixture.componentRef.setInput('heading', 'Book Collection Manager');
     await fixture.whenStable();
   });
 

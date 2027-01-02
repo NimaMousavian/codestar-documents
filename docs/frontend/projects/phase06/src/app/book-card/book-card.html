@@ -21,18 +21,18 @@
 
       <div class="flex items-center gap-2">
         <mat-icon class="text-base">calendar_today</mat-icon>
-        <span>{{ book().publicationDate || 'نامشخص' }}</span>
+        <span>{{ (book().publicationDate | date: 'mediumDate')  || 'نامشخص' }}</span>
       </div>
     </div>
   </mat-card-content>
 
   <!-- دکمه‌های عملیات -->
   <mat-card-actions class="flex justify-end gap-2 px-4 pb-3">
-    <button mat-icon-button color="primary" (click)="onEdit()" matTooltip="ویرایش">
+    <button mat-icon-button color="primary" (click)="edit.emit(book())" matTooltip="ویرایش">
       <mat-icon>edit</mat-icon>
     </button>
 
-    <button mat-icon-button color="warn" (click)="onDelete()" matTooltip="حذف">
+    <button mat-icon-button color="warn" (click)="delete.emit(book().id)" matTooltip="حذف">
       <mat-icon>delete</mat-icon>
     </button>
   </mat-card-actions>

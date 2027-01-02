@@ -12,6 +12,8 @@ import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Book } from '../../models/book.model';
+import { MatSelectModule } from '@angular/material/select';
+import { GENRES } from '../models/genres';
 
 
 @Component({
@@ -23,21 +25,21 @@ import { Book } from '../../models/book.model';
     MatDialogContent,
     MatFormFieldModule,
     MatInputModule,
+    MatSelectModule,
   ],
-  standalone: true,
   selector: 'app-dialog-book-form',
   styleUrl: './dialog-book-form.css',
   templateUrl: './dialog-book-form.html',
 })
-export class DialogBookForm implements OnInit{
-
+export class DialogBookForm implements OnInit {
   bookForm: FormGroup;
-  isEditMode = false;
+  genres = GENRES;
 
   private fb = inject(FormBuilder);
   readonly dialogRef = inject(MatDialogRef<DialogBookForm>);
 
   data = inject<Book | null>(MAT_DIALOG_DATA);
+  isEditMode = !!this.data;
 
   constructor() {
     this.bookForm = this.fb.group({
@@ -49,13 +51,12 @@ export class DialogBookForm implements OnInit{
     });
   }
 
-
-ngOnInit(): void {
-  if (this.data) {
-    this.isEditMode = true;
-    this.bookForm.patchValue(this.data);
+  ngOnInit(): void {
+    if (this.data) {
+      this.isEditMode = true;
+      this.bookForm.patchValue(this.data);
+    }
   }
-}
 
   onSubmit() {
     if (this.bookForm.valid) {

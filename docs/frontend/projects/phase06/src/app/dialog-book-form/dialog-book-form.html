@@ -1,4 +1,10 @@
-<h2 mat-dialog-title>افزودن کتاب</h2>
+<h2 mat-dialog-title>
+  @if (isEditMode) {
+    ویرایش کتاب
+  } @else {
+    افزودن کتاب
+  }
+</h2>
 
 <mat-dialog-content>
   <form [formGroup]="bookForm" class="flex flex-col gap-4 pt-2">
@@ -21,7 +27,11 @@
 
     <mat-form-field appearance="outline" class="w-full">
       <mat-label>ژانر</mat-label>
-      <input matInput formControlName="genre" />
+      <mat-select formControlName="genre">
+        @for (genre of genres; track genre) {
+          <mat-option [value]="genre">{{ genre }}</mat-option>
+        }
+      </mat-select>
       @if (bookForm.get('genre')?.hasError('required') && bookForm.get('genre')?.touched) {
         <mat-error>ژانر الزامی است</mat-error>
       }
